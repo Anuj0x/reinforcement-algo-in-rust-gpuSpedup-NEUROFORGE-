@@ -1,0 +1,23 @@
+{
+  "network": {
+    "input_dims": 8,
+    "hidden_dims": [256, 128],
+    "output_dims": 4,
+    "learning_rate": 0.0001
+  },
+  "training": {
+    "episodes": 20000,
+    "gamma": 0.99,
+    "save_interval": 100,
+    "eval_interval": 250,
+    "max_steps_per_episode": 1000,
+    "batch_size": 1
+  },
+  "environment": {
+    "name": "LunarLander-v2",
+    "render": false,
+    "seed": 42
+  },
+  "model_path": "reinforce_model.bin",
+  "log_dir": "logs"
+}
